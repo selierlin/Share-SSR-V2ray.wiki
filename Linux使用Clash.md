@@ -4,11 +4,11 @@
 
 1. 下载客户端：[clash地址](https://github.com/Dreamacro/clash/releases) , 选择对应系统的下载，这里我选的如图所示
 
-![image-20230404180230230](../files/images/image-20230404180230230.png)
+![image-20230404180230230](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20230404180230230.png)
 
 下图是直接在Linux中下载的截图
 
-![image-20230404180741868](../files/images/image-20230404180741868.png)
+![image-20230404180741868](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20230404180741868.png)
 
 
 
@@ -21,7 +21,7 @@
 
 如果是执行 `./clash` 则会到 `~/.config/clash` 下读取 `config.yaml` 和 `Country.mmdb` 文件
 
-![image-20230404182144107](../files/images/image-20230404182144107.png)
+![image-20230404182144107](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20230404182144107.png)
 
 > 这里可能需要设置一下代理才可以将 Country.mmdb 文件下载下来，你可以从其他地方下载后拷贝到服务器，或者需要你有科学上网条件，可以执行下面命令
 >
@@ -33,7 +33,7 @@
 
 6. 下载配置文件替换为 `config.yaml` , 这个配置为你购买的服务的订阅配置
 
-![image-20230404181933568](../files/images/image-20230404181933568.png)
+![image-20230404181933568](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20230404181933568.png)
 
 7. 启动：`./clash -d .`  执行即可
 
@@ -72,15 +72,15 @@
 2. 安装：`pnpm i`
 3. 启动：`pnpm start` ，打包到nginx启动：`pnpm build`
 
-![image-20230404200144481](../files/images/image-20230404200144481.png)
+![image-20230404200144481](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20230404200144481.png)
 
 4. 打开：http://localhost:5773 即可完成
 
-![image-20230404204653131](../files/images/image-20230404204653131.png)
+![image-20230404204653131](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20230404204653131.png)
 
 > 如果需要其他局域网访问的话，需要在 `package.json` 文件中增加 `--host` 的配置
 
-![image-20230404203023940](../files/images/image-20230404203023940.png)
+![image-20230404203023940](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20230404203023940.png)
 
 ### 安装Docker版Clash-UI
 
