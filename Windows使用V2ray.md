@@ -18,7 +18,7 @@ v2rayN 是Windows 上对新手比较友好的代理工具。推荐32 位版本�
 
 为了确保v2rayN 正常运行，在安装和运行过程中有任何警告窗口都不要阻止。
 
-![image-20200920095947265](../files/images/image-20200920095947265.png)
+![image-20200920095947265](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20200920095947265.png)
 
 
 
@@ -37,7 +37,7 @@ v2rayN 是Windows 上对新手比较友好的代理工具。推荐32 位版本�
 使用
 --
 
-*   在屏幕底部任务栏右键点击v2rayN图标>选择「Http代理模式」>「开启PAC ，并自动配置PAC（PAC模式）」（如果弹出防火墙安全警报，请点击「允许访问」）![image-20200920095853448](../files/images/image-20200920095853448.png)
+*   在屏幕底部任务栏右键点击v2rayN图标>选择「Http代理模式」>「开启PAC ，并自动配置PAC（PAC模式）」（如果弹出防火墙安全警报，请点击「允许访问」）![image-20200920095853448](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20200920095853448.png)
     
 *   返回v2rayN 主界面，右键点击您需要连接的服务器节点> 「设为活动服务器」。
     
