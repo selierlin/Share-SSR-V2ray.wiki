@@ -130,24 +130,24 @@ Clash/SS/SSR/V2ray使用教程/机场推荐/直连网站/镜像网站/科学上�
 
 #### Shadowsocks 使用教程
 
-[Windows](SS/2-windows-setup-guide-cn.md)  |  [macOS](SS/3-macos-setup-guide-cn.md)  |  [iOS](SS/4-ios-setup-guide-cn.md)  |  [Android](SS/5-android-setup-guide-cn.md)  |  [Linux](SS/6-linux-setup-guide-cn.md)
+[Windows](2-windows-setup-guide-cn.md)  |  [macOS](3-macos-setup-guide-cn.md)  |  [iOS](4-ios-setup-guide-cn.md)  |  [Android](5-android-setup-guide-cn.md)  |  [Linux](6-linux-setup-guide-cn.md)
 
 #### ShadowsockR 使用教程
 
-[Windows](SSR/11-windows-setup-guide-cn.md)  |  [macOS](SSR/12-macos-setup-guide-cn.md)  |  [iOS](SSR/13-ios-setup-guide-cn.md)  |  [Android](SSR/14-android-setup-guide-cn.md)  |  [Linux](SSR/15-linux-setup-guide-cn.md)
+[Windows](11-windows-setup-guide-cn.md)  |  [macOS](12-macos-setup-guide-cn.md)  |  [iOS](13-ios-setup-guide-cn.md)  |  [Android](14-android-setup-guide-cn.md)  |  [Linux](15-linux-setup-guide-cn.md)
 
 #### V2ray 使用教程
 
-[Windows](V2ray/V2rayN_Windows.md)  |  [Android](V2ray/V2ray_Android.md) 
+[Windows](V2rayN_Windows.md)  |  [Android](V2ray_Android.md)
 
 
 #### 其它教程
 
-Proxy SwitchyOmega设置教程：[Chrome](Other/7-2-chrome-setup-guide-cn.md)  |  [Firefox](Other/7-1-firefox-setup-guide-cn.md)
+Proxy SwitchyOmega设置教程：[Chrome](7-2-chrome-setup-guide-cn.md)  |  [Firefox](7-1-firefox-setup-guide-cn.md)
 
-[Proxifier 设置教程](Other/8-proxifier-settings.md)
+[Proxifier 设置教程](8-proxifier-settings.md)
 
-[设置自定义 DNS 服务器](Other/9-dns-setup-guide-cn.md)
+[设置自定义 DNS 服务器](9-dns-setup-guide-cn.md)
 
 ---
 
