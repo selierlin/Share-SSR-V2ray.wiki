@@ -29,10 +29,10 @@ Clash for Windows 可能是Windows 上最好用的代理工具。
     
 *   **导入订阅地址**
     
-    1.  打开Clash for Windows 应用程序。![image-20200920095253459](../files/images/image-20200920095253459.png)
+    1.  打开Clash for Windows 应用程序。![image-20200920095253459](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20200920095253459.png)
     2.  前往配置管理「Profiles」界面，同时按下「 Ctrl + V 」粘贴刚刚复制的「配置文件地址」，然后轻点「Download」，成功下载后会在下方显示配置文件卡片，轻点「配置文件卡片」以选中，当前使用的配置文件将以黑色显示。
     
-    ![image-20200920095443703](../files/images/image-20200920095443703.png)
+    ![image-20200920095443703](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/image-20200920095443703.png)
 
 使用
 --
