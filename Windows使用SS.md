@@ -28,7 +28,7 @@
 访问 Shadowsocks Windows 客户端 [下载页面](https://github.com/shadowsocks/shadowsocks-windows/releases)。
 下载最新版本的 `Shadowsocks-x.x.x.zip`  (`x.x.x`为版本号) 。
 
-![下载页面](../files/images/win-shadowsockDownload.png)
+![下载页面](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-shadowsockDownload.png)
 
 或是前往 [客户端中心](https://shadowsocks.org/en/download/clients.html) 下载
 
@@ -38,11 +38,11 @@
 点击 "浏览" 选择想要解压到的文件目录 > "完成时显示提取的文件" > "提取"。
 双击运行 `Shadowsocks.exe`。
 
-![解压 Shadowsocks.exe](../files/images/win-unzipSS.png)
+![解压 Shadowsocks.exe](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-unzipSS.png)
 
-![解压 Shadowsocks.exe](../files/images/win-unzipSS2.png)
+![解压 Shadowsocks.exe](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-unzipSS2.png)
 
-![双击运行 Shadowsocks.exe](../files/images/win-doubleClickSS.png)
+![双击运行 Shadowsocks.exe](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-doubleClickSS.png)
 
 
 
@@ -55,47 +55,47 @@
 
 从分享节点的网站中依次填入相应信息，确定即可
 
-![1549868618888](../files/images/1549868618888.png)
+![1549868618888](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/1549868618888.png)
 
 
 #### 二维码方式增加节点
 
 **在分享节点的网站中一般都有查看二维码的功能。**
 
-![1549868214348](../files/images/1549868214348.png)
+![1549868214348](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/1549868214348.png)
 
 此二维码同样适用于其他客户端。
 
-* 右键状态栏![ss icon](../files/images/win-icon.png) > "服务器” > "扫描屏幕上的二维码"。
+* 右键状态栏![ss icon](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-icon.png) > "服务器” > "扫描屏幕上的二维码"。
 * 点击 "启用系统代理" 。
 
-![QR](../files/images/win-QR.png)
+![QR](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-QR.png)
 
 
 #### 配置文件添加账号
 
 * 将 `gui-config.json` 拖移到和 `Shadowsocks.exe` 同一个文件目录下。
 
-![gui-config.json 拖到和 Shadowsocks.exe 同目录](../files/images/win-together.png)
+![gui-config.json 拖到和 Shadowsocks.exe 同目录](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-together.png)
 
-* 双击 `Shadowsocks.exe` > 右键状态栏 ![ss icon](../files/images/win-icon.png) >  单击 “服务器”  > 即可看到服务器信息已自动填充完成。
+* 双击 `Shadowsocks.exe` > 右键状态栏 ![ss icon](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-icon.png) >  单击 “服务器”  > 即可看到服务器信息已自动填充完成。
 
-![即可看到服务器信息已自动填充完成](../files/images/win-
+![即可看到服务器信息已自动填充完成](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-
 fill.png)
 
-* 右键状态栏![ss icon](../files/images/win-icon.png) > "启用系统代理”。
+* 右键状态栏![ss icon](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-icon.png) > "启用系统代理”。
 
-![右键图标](../files/images/win-enable.png)
+![右键图标](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-enable.png)
 
 
 ## 配置系统代理模式
-* 右键状态栏![ss icon](../files/images/win-icon.png) > "系统代理模式" > "PAC模式"。
+* 右键状态栏![ss icon](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-icon.png) > "系统代理模式" > "PAC模式"。
 
 * 如果使用 PAC 模式无法访问网站，请点击 [Pac文件下载](https://portal.shadowsocks.nu/dl.php?type=d&id=14) 下载 pac 配置文件，将  `pac.txt` 文件拖放在与 `Shadowsocks.exe` 相同的文件目录下。
 
-![pac模式](../files/images/win-pac.png)
+![pac模式](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-pac.png)
 
-![下载 pac](../files/images/win-pact.png)
+![下载 pac](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/win-pact.png)
 
 ## 注意事项
 - **PAC 模式** 表示可以实现自动代理， 及本来可以访问的网站不会经过代理，推荐日常使用。
