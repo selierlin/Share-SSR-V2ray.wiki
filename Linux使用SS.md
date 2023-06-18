@@ -15,14 +15,14 @@
 转到 Shadowsocks [下载页面](https://github.com/shadowsocks/shadowsocks-qt5/releases)。
 点击最新版本的 `Shadowsocks-Qt5-x.x.x-x86_64.AppImage` 进行下载 (`x.x.x`为版本号) 。
 
-![下载客户端](../files/images/ubuntu-shadowsockDownload.png)
+![下载客户端](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ubuntu-shadowsockDownload.png)
 
 #### 2. 安装客户端
 
 1. **右键**单击 "Shadowsocks-Qt5-x.x.x-x86_64.AppImage"  > 选择 "Properties" > 单击 "Permissions" > 在"Allow excuting file as program" 上打勾。
 2. 双击即可运行
 
-![下载客户端](../files/images/ubuntu-permission.png)
+![下载客户端](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ubuntu-permission.png)
 
 对于32位的系统可能无法运行，所以需要按下面的步骤来安装客户端
 
@@ -37,7 +37,7 @@ sudo apt-get install shadowsocks-qt5
 
 3. 如果安装成功之后，按`win键`搜索应该能够找到软件，如下图所示：
 
-![1561006456277](../files/images/1561006456277.png)
+![1561006456277](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/1561006456277.png)
 
 ## 配置 Shadowsocks 账号
 
@@ -48,7 +48,7 @@ sudo apt-get install shadowsocks-qt5
 
 >  以上操作可能不相同，主要目的就是从分享节点的网站中获取节点配置信息。
 
-![查看你的节点信息。](../files/images/int-portal-productdetail.png)
+![查看你的节点信息。](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/int-portal-productdetail.png)
 
 下面两种方法，任选其一
 
@@ -56,7 +56,7 @@ sudo apt-get install shadowsocks-qt5
 
 * 双击`Shadowsocks-Qt5-x.x.x-x86_64.AppImage` > "Connection" > "Add" > "Manually"。
 
-![Ubuntu 手动设置](../files/images/ubuntu-manually.png)
+![Ubuntu 手动设置](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ubuntu-manually.png)
 
 * 填写 "Server Address" （为你的节点服务器地址）> 填写"Server Port"（为你的服务端口) > 填写 "Password" （为你的登陆密码)。
 
@@ -64,7 +64,7 @@ sudo apt-get install shadowsocks-qt5
 
 >勾选 "Auto connect to connect on application start", 将会在开启 Shadowsocks-QT5 时自动连接至该服务器。
 
-![服务器设置](../files/images/ubuntu-shadowsocksSetting.png)
+![服务器设置](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ubuntu-shadowsocksSetting.png)
 
 #### 二维码方式添加服务器
 此二维码同样适用于其他客户端。
@@ -73,7 +73,7 @@ sudo apt-get install shadowsocks-qt5
 
 * 点击 "Connect" 图标 。
 
-![二维码设置](../files/images/ubuntu-QR.png)
+![二维码设置](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ubuntu-QR.png)
 
 ## 命令行客户端
 ### 1. 安装：
