@@ -9,11 +9,11 @@
 
 **这里假设您已经配置好 Shadowsocks 客户端，具体请参考**
 
-* [Windows 下安装配置 Shadowsocks 使用教程](../SS/2-windows-setup-guide-cn.md)
+* [Windows 下安装配置 Shadowsocks 使用教程](Windows使用SS)
 
-* [macOS 下安装配置 Shadowsocks 使用教程](../SS/3-macos-setup-guide-cn.md)
+* [macOS 下安装配置 Shadowsocks 使用教程](macOS使用SS)
 
-* [Linux 下安装配置 Shadowsocks 使用教程](../SS/6-linux-setup-guide-cn.md)
+* [Linux 下安装配置 Shadowsocks 使用教程](Linux使用SS)
 
 **本文并不适合任何手机上的 Firefox 浏览器。**  
 **本文仅适用于 Firefox Quantum （Firefox 57 以上版本）**
