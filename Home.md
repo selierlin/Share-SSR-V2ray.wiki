@@ -126,7 +126,7 @@ Clash/SS/SSR/V2ray使用教程/机场推荐/直连网站/镜像网站/科学上�
 
 #### Clash 使用教程
 
-[Windows](Clash/Clash_Windows.md)  |  [Mac](Clash/Clash_Mac.md) |  [Android](Clash/Clash_Android.md)  |  [Linux](Clash/Clash_Linux.md)
+[Windows](Clash_Windows.md)  |  [Mac](Clash_Mac.md) |  [Android](Clash_Android.md)  |  [Linux](Clash_Linux.md)
 
 #### Shadowsocks 使用教程
 
