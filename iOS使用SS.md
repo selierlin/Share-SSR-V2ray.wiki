@@ -37,7 +37,7 @@
 
 > 以上操作可能不相同，主要就是从分享节点的网站中获取节点配置信息。
 
-![查看你的节点信息。](../files/images/int-portal-productdetail.png)
+![查看你的节点信息。](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/int-portal-productdetail.png)
 
 #### 2. 添加服务器
 
@@ -46,7 +46,7 @@ Potatso Lite 的设置过程：
 * 从 App Store 安装后打开 Potatso Lite。
 * 点击 "立即使用" > "现在添加"。
 
-![从App Store安装后打开 Potatso Lite](../files/images/ios-step1.png)
+![从App Store安装后打开 Potatso Lite](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ios-step1.png)
 
 以下两种方法，任选其一
 
@@ -60,7 +60,7 @@ Potatso Lite 的设置过程：
 * 选择 "Shadowsocks“ > 填写 "服务器" > 填写 "端口" > 选择 "加密" > 填写 "密码" 。
 * 填写 "备注" 为可选项 > 点击右上角的 "✔"， 设置完成。
 
-![选择二维码](../files/images/ios-step2.png)
+![选择二维码](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ios-step2.png)
 
 
 
@@ -70,7 +70,7 @@ Potatso Lite 的设置过程：
 * 当看到左上角出现 VPN 字样时，代表连接成功。
 * **智能路由** 表示可以实现自动代理， 及本来可以访问的网站不会经过代理，推荐日常使用。
 
-![代理填写](../files/images/ios-step3.png)
+![代理填写](https://github.com/selierlin/Share-SSR-V2ray/blob/master/files/images/ios-step3.png)
 
 
 ## Shadowsocks 配置 - Shadowrocket
