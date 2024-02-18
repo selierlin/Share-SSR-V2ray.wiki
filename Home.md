@@ -7,7 +7,8 @@ Clash/SS/SSR/V2ray使用教程/机场推荐/直连网站/镜像网站/科学上�
 本文仅提供一种科学上网方法，不能保证其稳定性和速度。我们建议您寻找更加可靠的科学上网方式，以确保长期稳定的网络访问。
 
 临时存储网盘：
-- [阿里云盘](https://www.aliyundrive.com/s/FFkFcyVqQrr)
+
+- [Github仓库](https://github.com/selierlin/fq/tree/tools)
 
 
 ---
@@ -116,7 +117,7 @@ Clash/SS/SSR/V2ray使用教程/机场推荐/直连网站/镜像网站/科学上�
 
 ### 工具下载
 
-您可以在这里下载多种平台的工具及官网：[工具下载](工具下载)
+您可以在这里下载多种平台的工具及官网：[工具下载](tools.md)
 
 ---
 
@@ -126,31 +127,36 @@ Clash/SS/SSR/V2ray使用教程/机场推荐/直连网站/镜像网站/科学上�
 
 #### Clash 使用教程
 
-[Windows](Windows使用Clash)  |  [Mac](Mac使用Clash) |  [Android](Android使用Clash)  |  [Linux](Linux使用Clash)
+[Windows](Clash/Clash_Windows.md)  |  [Mac](Clash/Clash_Mac.md) |  [Android](Clash/Clash_Android.md)  |  [Linux](Clash/Clash_Linux.md)
 
 #### Shadowsocks 使用教程
 
-[Windows](Windows使用SS)  |  [macOS](macOS使用SS)  |  [iOS](iOS使用SS)  |  [Android](Android使用SS)  |  [Linux](Linux使用SS)
+[Windows](SS/2-windows-setup-guide-cn.md)  |  [macOS](SS/3-macos-setup-guide-cn.md)  |  [iOS](SS/4-ios-setup-guide-cn.md)  |  [Android](SS/5-android-setup-guide-cn.md)  |  [Linux](SS/6-linux-setup-guide-cn.md)
 
 #### ShadowsockR 使用教程
 
-[Windows](Windows使用SSR)  |  [macOS](macOS使用SSR)  |  [iOS](iOS使用SSR)  |  [Android](Android使用SSR)  |  [Linux](Linux使用SSR)
+[Windows](SSR/11-windows-setup-guide-cn.md)  |  [macOS](SSR/12-macos-setup-guide-cn.md)  |  [iOS](SSR/13-ios-setup-guide-cn.md)  |  [Android](SSR/14-android-setup-guide-cn.md)  |  [Linux](SSR/15-linux-setup-guide-cn.md)
 
 #### V2ray 使用教程
 
-[Windows](Windows使用V2ray)  |  [Android](Android使用V2ray)
+[Windows](V2ray/V2rayN_Windows.md)  |  [Android](V2ray/V2ray_Android.md) 
 
 
 #### 其它教程
 
-Proxy SwitchyOmega设置教程：[Chrome](Chrome设置SwitchyOmega)  |  [Firefox](Firefox设置SwitchyOmega)
+Proxy SwitchyOmega设置教程：[Chrome](Other/7-2-chrome-setup-guide-cn.md)  |  [Firefox](Other/7-1-firefox-setup-guide-cn.md)
 
-[Proxifier 设置教程](Proxifier设置教程)
+[Proxifier 设置教程](Other/8-proxifier-settings.md)
 
-[设置自定义 DNS 服务器](设置自定义DNS服务器)
+[设置自定义 DNS 服务器](Other/9-dns-setup-guide-cn.md)
 
 ---
 
 如果您有任何需求、问题或建议，欢迎提出。您也可以发送邮件至：[aselierlin@gmail.com](Mailto://aselierlin@gmail.com)
 
 如果本项目对您有所帮助，欢迎 [Star](https://github.com/selierlin/Share-SSR-V2ray)
+
+
+## Star 历史
+
+![Star History Chart](https://api.star-history.com/svg?repos=selierlin/Share-SSR-V2ray&type=Date)
